@@ -1,24 +1,9 @@
 {
-  "timestamp": "2026-11-29 19:41:53",
+  "timestamp": "2026-11-30 05:02:07",
   "total_movies_retained": 64,
   "total_channels_retained": 201,
   "purged_movies_count": 0,
-  "purged_channels_count": 2,
+  "purged_channels_count": 0,
   "purged_movies": [],
-  "purged_channels": [
-    {
-      "id": "live_ch_242",
-      "name": "Sadhna Plus News",
-      "url": "https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhananewstv/live.stream/playlist.m3u8",
-      "category": "NEWS",
-      "reason": "HTTP 404 Not Found/Gone"
-    },
-    {
-      "id": "live_ch_642",
-      "name": "Manoranjan TV",
-      "url": "https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 404 Not Found/Gone"
-    }
-  ]
+  "purged_channels": []
 }
