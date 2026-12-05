@@ -1,9 +1,31 @@
 {
-  "timestamp": "2026-12-04 20:24:21",
+  "timestamp": "2026-12-05 05:09:00",
   "total_movies_retained": 64,
-  "total_channels_retained": 201,
+  "total_channels_retained": 198,
   "purged_movies_count": 0,
-  "purged_channels_count": 0,
+  "purged_channels_count": 3,
   "purged_movies": [],
-  "purged_channels": []
+  "purged_channels": [
+    {
+      "id": "live_ch_725",
+      "name": "Kashish News",
+      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/kashishnews/playlist.m3u8",
+      "category": "NEWS",
+      "reason": "HTTP 404 Not Found/Gone"
+    },
+    {
+      "id": "live_ch_491",
+      "name": "Sudarshan News",
+      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/sudarshan/playlist.m3u8",
+      "category": "NEWS",
+      "reason": "HTTP 404 Not Found/Gone"
+    },
+    {
+      "id": "live_ch_667",
+      "name": "News 24",
+      "url": "https://streams.tangotv.in/NEWS24/ORIGIN/index.m3u8",
+      "category": "NEWS",
+      "reason": "HTTP 404 Not Found/Gone"
+    }
+  ]
 }
