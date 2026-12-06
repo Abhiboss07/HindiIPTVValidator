@@ -1,6 +1,6 @@
 {
   "version": 25,
-  "updated_at": "2026-12-06 04:48:29",
+  "updated_at": "2026-12-06 19:39:32",
   "total_movies": 58,
   "total_series": 6,
   "default_language_filter": "Hindi",
@@ -4283,30 +4283,6 @@
           "seasonNumber": 1,
           "title": "Season 1 (Hindi Dubbed Edition)",
           "episodes": [
-            {
-              "id": "solo_s1_e1",
-              "season": 1,
-              "episodeNumber": 1,
-              "title": "Episode 1: I'm Used to It",
-              "duration": "24m",
-              "streamUrl": "https://www.youtube-nocookie.com/embed/4Jw3tJUQOSA",
-              "sourceState": "DIRECT_STREAM_AVAILABLE",
-              "qualityHonestBadge": "1080p Full HD",
-              "qualityClass": "FULL HD",
-              "episodeType": "full_episode"
-            },
-            {
-              "id": "solo_s1_e2",
-              "season": 1,
-              "episodeNumber": 2,
-              "title": "Episode 2: If I Had One More Chance",
-              "duration": "24m",
-              "streamUrl": "https://www.youtube-nocookie.com/embed/4Jw3tJUQOSA",
-              "sourceState": "DIRECT_STREAM_AVAILABLE",
-              "qualityHonestBadge": "1080p Full HD",
-              "qualityClass": "FULL HD",
-              "episodeType": "full_episode"
-            },
             {
               "id": "solo_s1_e3",
               "season": 1,
