@@ -1,24 +1,17 @@
 {
-  "timestamp": "2026-12-08 22:46:38",
+  "timestamp": "2026-12-09 08:30:49",
   "total_movies_retained": 64,
-  "total_channels_retained": 196,
+  "total_channels_retained": 195,
   "purged_movies_count": 0,
-  "purged_channels_count": 2,
+  "purged_channels_count": 1,
   "purged_movies": [],
   "purged_channels": [
     {
-      "id": "live_ch_36",
-      "name": "Lighting Lives Blessing Nations TV South Asia (LLBN)",
-      "url": "https://brightstar-southasia-pull-secure.akamaized.net/brightstarsouthasia/stream.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 404 Not Found/Gone"
-    },
-    {
-      "id": "live_ch_647",
-      "name": "Anjan TV",
-      "url": "https://anjan.vstream.online/anjanorg/ngrp:anjan_hdall/playlist.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "URLError: [Errno 111] Connection refused"
+      "id": "live_ch_224",
+      "name": "Bharat Samachar",
+      "url": "https://idvd.multitvsolution.com/idvo/bharatsamachar.m3u8",
+      "category": "NEWS",
+      "reason": "URLError: _ssl.c:1001: The handshake operation timed out"
     }
   ]
 }
