@@ -1,17 +1,9 @@
 {
-  "timestamp": "2026-12-11 04:59:30",
+  "timestamp": "2026-12-12 04:46:15",
   "total_movies_retained": 64,
   "total_channels_retained": 194,
   "purged_movies_count": 0,
-  "purged_channels_count": 1,
+  "purged_channels_count": 0,
   "purged_movies": [],
-  "purged_channels": [
-    {
-      "id": "live_ch_657",
-      "name": "Epic Music",
-      "url": "https://streams.tangotv.in/EPICMUSIC/ORIGIN/index.m3u8",
-      "category": "MUSIC",
-      "reason": "HTTP 404 Not Found/Gone"
-    }
-  ]
+  "purged_channels": []
 }
