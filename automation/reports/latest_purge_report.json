@@ -1,31 +1,9 @@
 {
-  "timestamp": "2026-12-13 03:31:32",
-  "total_movies_retained": 65,
+  "timestamp": "2026-12-14 02:53:53",
+  "total_movies_retained": 68,
   "total_channels_retained": 191,
   "purged_movies_count": 0,
-  "purged_channels_count": 3,
+  "purged_channels_count": 0,
   "purged_movies": [],
-  "purged_channels": [
-    {
-      "id": "live_ch_330",
-      "name": "Bharat Express",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
-      "category": "NEWS",
-      "reason": "HTTP 404 Not Found/Gone"
-    },
-    {
-      "id": "live_ch_226",
-      "name": "Bharat Express",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
-      "category": "NEWS",
-      "reason": "HTTP 404 Not Found/Gone"
-    },
-    {
-      "id": "live_ch_670",
-      "name": "Bharat Express",
-      "url": "https://mumt07.tangotv.in/zHjX9OFlBHARATEXPRESS/index.m3u8",
-      "category": "NEWS",
-      "reason": "HTTP 404 Not Found/Gone"
-    }
-  ]
+  "purged_channels": []
 }
