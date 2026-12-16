@@ -1,37 +1,23 @@
 {
-  "timestamp": "2026-12-15 09:07:30",
-  "total_movies_retained": 71,
-  "total_channels_retained": 187,
+  "timestamp": "2026-12-16 05:23:23",
+  "total_movies_retained": 73,
+  "total_channels_retained": 185,
   "purged_movies_count": 0,
-  "purged_channels_count": 4,
+  "purged_channels_count": 2,
   "purged_movies": [],
   "purged_channels": [
     {
-      "id": "live_ch_407",
-      "name": "India Today",
-      "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-293160/master.m3u8",
-      "category": "ENTERTAINMENT",
+      "id": "live_ch_374",
+      "name": "News 1 India",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
+      "category": "NEWS",
       "reason": "HTTP 404 Not Found/Gone"
     },
     {
-      "id": "live_ch_313",
-      "name": "India Today",
-      "url": "https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-293160/master.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 404 Not Found/Gone"
-    },
-    {
-      "id": "live_ch_400",
-      "name": "Pasand TV",
-      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 404 Not Found/Gone"
-    },
-    {
-      "id": "live_ch_507",
-      "name": "Total TV Haryana",
-      "url": "https://d1msejlow1t3l4.cloudfront.net/fta/totaltv/playlist.m3u8",
-      "category": "ENTERTAINMENT",
+      "id": "live_ch_205",
+      "name": "News 1 India",
+      "url": "https://mumt07.tangotv.in/zHjX9OFlNEWS1INDIA/index.m3u8",
+      "category": "NEWS",
       "reason": "HTTP 404 Not Found/Gone"
     }
   ]
