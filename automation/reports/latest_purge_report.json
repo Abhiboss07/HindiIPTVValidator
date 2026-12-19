@@ -1,9 +1,59 @@
 {
-  "timestamp": "2026-12-19 03:02:36",
+  "timestamp": "2026-12-19 16:15:18",
   "total_movies_retained": 73,
-  "total_channels_retained": 185,
+  "total_channels_retained": 178,
   "purged_movies_count": 0,
-  "purged_channels_count": 0,
+  "purged_channels_count": 7,
   "purged_movies": [],
-  "purged_channels": []
+  "purged_channels": [
+    {
+      "id": "live_ch_296",
+      "name": "Aaj Tak HD",
+      "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+      "category": "NEWS",
+      "reason": "HTTP 403 Forbidden"
+    },
+    {
+      "id": "aajtak-hd",
+      "name": "Aaj Tak HD Live",
+      "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+      "category": "NEWS",
+      "reason": "HTTP 403 Forbidden"
+    },
+    {
+      "id": "aaj-tak-news-hd",
+      "name": "Aaj Tak HD News",
+      "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+      "category": "NEWS",
+      "reason": "HTTP 403 Forbidden"
+    },
+    {
+      "id": "live_ch_173",
+      "name": "Aaj Tak",
+      "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+      "category": "NEWS",
+      "reason": "HTTP 403 Forbidden"
+    },
+    {
+      "id": "live_ch_171",
+      "name": "Aaj Tak",
+      "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+      "category": "NEWS",
+      "reason": "HTTP 403 Forbidden"
+    },
+    {
+      "id": "live_ch_294",
+      "name": "Aaj Tak",
+      "url": "https://feeds.intoday.in/aajtak/api/aajtakhd/master.m3u8",
+      "category": "NEWS",
+      "reason": "HTTP 403 Forbidden"
+    },
+    {
+      "id": "live_ch_328",
+      "name": "BT TV",
+      "url": "https://feeds.intoday.in/bttv/itgd.m3u8",
+      "category": "ENTERTAINMENT",
+      "reason": "HTTP 403 Forbidden"
+    }
+  ]
 }
