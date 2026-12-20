@@ -1,9 +1,38 @@
 {
-  "timestamp": "2026-12-20 02:48:30",
+  "timestamp": "2026-12-20 16:30:41",
   "total_movies_retained": 73,
-  "total_channels_retained": 178,
+  "total_channels_retained": 174,
   "purged_movies_count": 0,
-  "purged_channels_count": 0,
+  "purged_channels_count": 4,
   "purged_movies": [],
-  "purged_channels": []
+  "purged_channels": [
+    {
+      "id": "live_ch_337",
+      "name": "Joy TV",
+      "url": "https://ktismaservers.in:3412/live/joytvlive.m3u8",
+      "category": "ENTERTAINMENT",
+      "reason": "HTTP 404 Not Found/Gone"
+    },
+    {
+      "id": "live_ch_25",
+      "name": "Epic Music Digital",
+      "url": "https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8",
+      "category": "MUSIC",
+      "reason": "HTTP 504 Server Offline"
+    },
+    {
+      "id": "live_ch_90",
+      "name": "Epic Kids Digital",
+      "url": "https://cc-t8lqe1o99pszu.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t8lqe1o99pszu/playlist.m3u8",
+      "category": "ENTERTAINMENT",
+      "reason": "HTTP 504 Server Offline"
+    },
+    {
+      "id": "live_ch_53",
+      "name": "Epic Music",
+      "url": "https://cc-3cyxq80qusspd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-3cyxq80qusspd/playlist.m3u8",
+      "category": "MUSIC",
+      "reason": "HTTP 504 Server Offline"
+    }
+  ]
 }
