@@ -1,9 +1,17 @@
 {
-  "timestamp": "2026-12-21 03:03:54",
+  "timestamp": "2026-12-21 20:46:21",
   "total_movies_retained": 73,
-  "total_channels_retained": 174,
+  "total_channels_retained": 173,
   "purged_movies_count": 0,
-  "purged_channels_count": 0,
+  "purged_channels_count": 1,
   "purged_movies": [],
-  "purged_channels": []
+  "purged_channels": [
+    {
+      "id": "live_ch_589",
+      "name": "9X Jalwa",
+      "url": "https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8",
+      "category": "MUSIC",
+      "reason": "Exception: The read operation timed out"
+    }
+  ]
 }
