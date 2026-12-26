@@ -1,9 +1,24 @@
 {
-  "timestamp": "2026-12-26 03:47:29",
+  "timestamp": "2026-12-26 17:07:05",
   "total_movies_retained": 73,
-  "total_channels_retained": 173,
+  "total_channels_retained": 171,
   "purged_movies_count": 0,
-  "purged_channels_count": 0,
+  "purged_channels_count": 2,
   "purged_movies": [],
-  "purged_channels": []
+  "purged_channels": [
+    {
+      "id": "live_ch_128",
+      "name": "Hosanna TV Hindi",
+      "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
+      "category": "ENTERTAINMENT",
+      "reason": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)"
+    },
+    {
+      "id": "live_ch_842",
+      "name": "Hosanna TV Global",
+      "url": "https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8",
+      "category": "ENTERTAINMENT",
+      "reason": "URLError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1018)"
+    }
+  ]
 }
