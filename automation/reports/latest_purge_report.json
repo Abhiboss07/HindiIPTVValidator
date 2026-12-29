@@ -1,17 +1,9 @@
 {
-  "timestamp": "2026-12-28 21:48:36",
+  "timestamp": "2026-12-29 05:15:29",
   "total_movies_retained": 73,
   "total_channels_retained": 169,
   "purged_movies_count": 0,
-  "purged_channels_count": 1,
+  "purged_channels_count": 0,
   "purged_movies": [],
-  "purged_channels": [
-    {
-      "id": "live_ch_404",
-      "name": "First India News [Not 24/7]",
-      "url": "https://xlbor37ydvaj-hls-live.wmncdn.net/firstindianewstv1/live.stream/index.m3u8",
-      "category": "NEWS",
-      "reason": "URLError: [Errno -3] Temporary failure in name resolution"
-    }
-  ]
+  "purged_channels": []
 }
