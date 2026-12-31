@@ -1,81 +1,9 @@
 {
-  "timestamp": "2026-12-30 18:52:02",
+  "timestamp": "2026-12-31 04:16:38",
   "total_movies_retained": 70,
   "total_channels_retained": 161,
-  "purged_movies_count": 3,
-  "purged_channels_count": 7,
-  "purged_movies": [
-    {
-      "id": "vod_chennai_express_14_gb",
-      "title": "Chennai Express 14 GB",
-      "type": "movie",
-      "streamUrl": "https://archive.org/download/www.-4-movie-rulz.ag-chennai-express-2013-720p-blu-ray-telugu-tamil-hindi-mal-1.4-gb-esub/www.4MovieRulz.ag%20-%20Chennai%20Express%20%282013%29%20720p%20BluRay%20-%20%5BTelugu%20%20Tamil%20%20Hindi%20%20Mal%5D%20-%201.4GB%20ESub.mkv",
-      "reason": "URLError: timed out"
-    },
-    {
-      "id": "vod_animal",
-      "title": "Animal",
-      "type": "movie",
-      "streamUrl": "https://archive.org/download/animal-v-2-2023-hindi-bollywood-hq-720p/Animal%20V2%20%282023%29%20Hindi%20Bollywood%20HQ%20720p.mkv",
-      "reason": "URLError: timed out"
-    },
-    {
-      "id": "vod_allof_us_are_dead_s01",
-      "title": "Allof Us Are Dead S01",
-      "type": "movie",
-      "streamUrl": "https://archive.org/download/allof-us-are-dead.-s01.-1080p-hevc/World4ufree1.me_AllofUsAreDead.S01.E01.1080pHEVC.mkv",
-      "reason": "URLError: [Errno 104] Connection reset by peer"
-    }
-  ],
-  "purged_channels": [
-    {
-      "id": "live_ch_47",
-      "name": "E 24",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zee24kalak/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/497f7199-758d-495d-9d2f-a5489231c428/14b7c8ec-16da-47f2-8d7e-5bbaec67b3e2/3.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 403 Forbidden"
-    },
-    {
-      "id": "live_ch_820",
-      "name": "Zee Bharat",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 403 Forbidden"
-    },
-    {
-      "id": "live_ch_155",
-      "name": "Zee Bharat",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 403 Forbidden"
-    },
-    {
-      "id": "live_ch_164",
-      "name": "Zee Madhya Pradesh Chhattisgarh",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeemadhyachhattisgarh/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2ab17056-6187-4f0e-a34d-f436ac479d6c/main.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 403 Forbidden"
-    },
-    {
-      "id": "live_ch_557",
-      "name": "WION",
-      "url": "http://vg-zeefta.akamaized.net/ptnr-yupptv/title-wion/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/20c3c0d9-0256-43fe-bca6-70fdd490b957/main.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 403 Forbidden"
-    },
-    {
-      "id": "live_ch_162",
-      "name": "Zee Delhi NCR Haryana",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeedelhincr/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/cc483a15-1b39-4642-872d-5d08d362ed01/main.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 403 Forbidden"
-    },
-    {
-      "id": "live_ch_166",
-      "name": "Zee Rajasthan",
-      "url": "https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeerajashthannews/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/8e864b9a-1681-41a0-99a6-387490bc5b24/main.m3u8",
-      "category": "ENTERTAINMENT",
-      "reason": "HTTP 403 Forbidden"
-    }
-  ]
+  "purged_movies_count": 0,
+  "purged_channels_count": 0,
+  "purged_movies": [],
+  "purged_channels": []
 }
