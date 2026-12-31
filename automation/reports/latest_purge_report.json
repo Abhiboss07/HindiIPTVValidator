@@ -1,9 +1,17 @@
 {
-  "timestamp": "2026-12-31 04:16:38",
+  "timestamp": "2026-12-31 19:14:35",
   "total_movies_retained": 70,
-  "total_channels_retained": 161,
+  "total_channels_retained": 160,
   "purged_movies_count": 0,
-  "purged_channels_count": 0,
+  "purged_channels_count": 1,
   "purged_movies": [],
-  "purged_channels": []
+  "purged_channels": [
+    {
+      "id": "live_ch_248",
+      "name": "Dangal TV",
+      "url": "https://live-dangal.akamaized.net/liveabr/playlist.m3u8",
+      "category": "ENTERTAINMENT",
+      "reason": "HTTP 404 Not Found/Gone"
+    }
+  ]
 }
