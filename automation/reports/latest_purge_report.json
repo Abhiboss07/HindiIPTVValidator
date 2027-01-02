@@ -1,9 +1,17 @@
 {
-  "timestamp": "2027-01-02 04:00:22",
+  "timestamp": "2027-01-02 17:40:49",
   "total_movies_retained": 70,
-  "total_channels_retained": 159,
+  "total_channels_retained": 158,
   "purged_movies_count": 0,
-  "purged_channels_count": 0,
+  "purged_channels_count": 1,
   "purged_movies": [],
-  "purged_channels": []
+  "purged_channels": [
+    {
+      "id": "live_ch_408",
+      "name": "India TV Speed News",
+      "url": "https://cc-lyf4c0hwzg5dd.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lyf4c0hwzg5dd/v1/vglive-sk-479089/main.m3u8",
+      "category": "NEWS",
+      "reason": "URLError: [Errno 104] Connection reset by peer"
+    }
+  ]
 }
